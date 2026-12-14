@@ -13,7 +13,7 @@ I'm an advanced physics student at the Universidad de Buenos Aires and an electr
 | [Las Vegas GP 2026 prediction](https://github.com/santinoviviani/f1-las-vegas-2026-prediction) | Machine-learning prediction of a Formula 1 race before qualifying, checked against the real result |
 | [Luces WiFi](https://github.com/santinoviviani/Luces-Wifi) | A desktop app that controls the smart lights at home from different brands, over the local network |
 
-**Tools:** Python (NumPy, pandas, SciPy, Matplotlib, scikit-learn, PyTorch), Jupyter, Flask, LaTeX, Git. In the lab: oscilloscope, lock-in amplifier, signal processing.
+**Tools:** Python (NumPy, pandas, SciPy, Matplotlib, scikit-learn, XGBoost, PyTorch), Jupyter, pytest, Flask, LaTeX, Git. In the lab: oscilloscope and analog electronics.
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/santino-viviani-33233a379/) · santinoviviani17@gmail.com · Buenos Aires, Argentina
 
@@ -35,7 +35,7 @@ Soy estudiante avanzado de la Licenciatura en Ciencias Físicas en la Universida
 | [Predicción del GP de Las Vegas 2026](https://github.com/santinoviviani/f1-las-vegas-2026-prediction) | Predicción con machine learning de una carrera de Fórmula 1 antes de la clasificación, comparada con el resultado real |
 | [Luces WiFi](https://github.com/santinoviviani/Luces-Wifi) | Una app de escritorio que maneja las luces de mi casa, aunque sean de marcas distintas, por la red local |
 
-**Herramientas:** Python (NumPy, pandas, SciPy, Matplotlib, scikit-learn, PyTorch), Jupyter, Flask, LaTeX, Git. En el laboratorio: osciloscopio, amplificador lock-in, procesamiento de señales.
+**Herramientas:** Python (NumPy, pandas, SciPy, Matplotlib, scikit-learn, XGBoost, PyTorch), Jupyter, pytest, Flask, LaTeX, Git. En el laboratorio: osciloscopio y electrónica analógica.
 
 **Contacto:** [LinkedIn](https://www.linkedin.com/in/santino-viviani-33233a379/) · santinoviviani17@gmail.com · Buenos Aires, Argentina
 
