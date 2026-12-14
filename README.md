@@ -4,7 +4,7 @@ I'm an advanced physics student at the Universidad de Buenos Aires and an electr
 
 **Projects**
 
-| | |
+| Project | What it is |
 |---|---|
 | [Leidenfrost effect in liquid nitrogen](https://github.com/santinoviviani/leidenfrost-liquid-nitrogen) | Measured how copper cools in liquid nitrogen, rebuilt the boiling curve and compared it with a heat-transfer model |
 | [Conductance quantization](https://github.com/santinoviviani/conductance-quantization) | Copper nanocontacts that conduct in steps of $2e^2/h$; re-analysis of the electronics and a Monte Carlo model |
@@ -26,7 +26,7 @@ Soy estudiante avanzado de la Licenciatura en Ciencias Físicas en la Universida
 
 **Proyectos**
 
-| | |
+| Proyecto | De qué se trata |
 |---|---|
 | [Efecto Leidenfrost en nitrógeno líquido](https://github.com/santinoviviani/leidenfrost-liquid-nitrogen) | Medimos cómo se enfría el cobre en nitrógeno líquido, armamos la curva de ebullición y la comparamos con un modelo de transferencia de calor |
 | [Cuantización de la conductancia](https://github.com/santinoviviani/conductance-quantization) | Nanocontactos de cobre que conducen en escalones de $2e^2/h$; reanálisis de la electrónica y un modelo de Monte Carlo |
