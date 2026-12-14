@@ -21,7 +21,7 @@ Advanced Physics student at the University of Buenos Aires · Electromechanical 
 
 Days before the 2026 Las Vegas Grand Prix we predicted the starting grid, the places gained on lap 1, the chance of a safety car and the finishing order, using public data from 2021 to 2026 (Jolpica and OpenF1 APIs). Every model had to beat a simple baseline with a bootstrap confidence interval; when one didn't, we said so. After the race, I compared the prediction with what actually happened.
 
-<img src="https://github.com/santinoviviani/f1-las-vegas-2026-prediction/raw/main/figures/prediction_vs_race_en.png" width="100%">
+<p align="center"><img src="https://github.com/santinoviviani/f1-las-vegas-2026-prediction/raw/main/figures/prediction_vs_race_en.png" width="75%"></p>
 
 | Grid vs. real qualifying | Pole position | Finishing order error | Drivers inside their 80% range |
 |:---:|:---:|:---:|:---:|
@@ -37,10 +37,10 @@ Days before the 2026 Las Vegas Grand Prix we predicted the starting grid, the pl
 
 Particle paths in flows that change in time (Runge–Kutta 4), a neural network that learns a trajectory while obeying the equations of motion (PINN, PyTorch), and spectral solvers for three nonlinear wave equations. Every solver is checked against exact solutions with automated tests.
 
-<p>
-<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/lineas_de_corriente_ii.gif" width="32%">
-<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/burgers_no_viscoso.gif" width="32%">
-<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/kdv_dos_solitones.gif" width="32%">
+<p align="center">
+<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/lineas_de_corriente_ii.gif" height="200">
+<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/burgers_no_viscoso.gif" height="200">
+<img src="https://github.com/santinoviviani/fluid-dynamics-simulations/raw/main/figures/kdv_dos_solitones.gif" height="200">
 </p>
 
 | Soliton after 20 units of travel | Two-soliton phase shifts | Burgers energy balance | KdV energy |
