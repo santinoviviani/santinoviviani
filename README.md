@@ -15,7 +15,7 @@ Advanced Physics student at the University of Buenos Aires · Electromechanical 
 
 <br>
 
-## 🏁 Predicting a Formula 1 race before qualifying
+## Predicting a Formula 1 race before qualifying
 
 **[f1-las-vegas-2026-prediction](https://github.com/santinoviviani/f1-las-vegas-2026-prediction)** · team project with Lucas Virzi and Franco Villegas
 
@@ -31,7 +31,7 @@ Days before the 2026 Las Vegas Grand Prix we predicted the starting grid, the pl
 
 <br>
 
-## 🌊 Fluid dynamics simulations and physics-informed neural networks
+## Fluid dynamics simulations and physics-informed neural networks
 
 **[fluid-dynamics-simulations](https://github.com/santinoviviani/fluid-dynamics-simulations)** · coursework with Candela Gallo and Francisco Maresca
 
@@ -51,9 +51,9 @@ Particle paths in flows that change in time (Runge–Kutta 4), a neural network 
 
 <br>
 
-## 🔬 Experimental physics
+## Experimental physics
 
-Three lab projects at UBA. In each one we built the setup and measured, and later I re-analysed the data and wrote a model in Python that explains it.
+Three lab projects at UBA. In each one we built the setup and measured, and later I re-analysed the data and wrote a model in Python to compare it with.
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ Copper cooling in liquid nitrogen. Boiling curve rebuilt from the measurements a
 <td width="33%" valign="top">
 <a href="https://github.com/santinoviviani/conductance-quantization"><img src="https://github.com/santinoviviani/conductance-quantization/raw/main/figures/traces_in_g0.png"></a>
 <br><b><a href="https://github.com/santinoviviani/conductance-quantization">Conductance quantization</a></b><br>
-Copper nanocontacts that conduct in steps of 2e²/h. Measurement electronics, re-analysis and a Monte Carlo model.
+Copper nanocontacts whose conductance drops in flat steps as they break. Measurement electronics, re-analysis and a Monte Carlo model.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/santinoviviani/eddy-current-metal-detector"><img src="https://github.com/santinoviviani/eddy-current-metal-detector/raw/main/figures/change_by_sample.png"></a>
@@ -77,9 +77,9 @@ A Colpitts oscillator that detects non-magnetic metals, explained with an eddy-c
 
 <br>
 
-## 💡 Side project: Luces WiFi
+## Side project: Hi-lights
 
-**[Luces-Wifi](https://github.com/santinoviviani/Luces-Wifi)** · a desktop app that controls the smart lights at home from different brands (Tuya and Magic Home) over the local network, with groups, moods, schedules and a demo mode. Flask server and a web interface.
+**[Luces-Wifi](https://github.com/santinoviviani/Luces-Wifi)** · a Windows and Android app that controls my smart lights (Tuya and Magic Home) and a pet feeder from one screen, with groups, moods, schedules and a demo mode. Lights are controlled over the local network, and Tuya's cloud is used away from home. Flask server and a web interface.
 
 <img src="https://github.com/santinoviviani/Luces-Wifi/raw/main/docs/captura.png" width="70%">
 
@@ -120,7 +120,7 @@ Soy estudiante avanzado de la Licenciatura en Ciencias Físicas en la UBA y téc
 - **[Predicción del GP de Las Vegas 2026](https://github.com/santinoviviani/f1-las-vegas-2026-prediction):** grilla, primera vuelta, safety car y llegada predichos antes de la clasificación y comparados con la carrera real.
 - **[Simulaciones de fluidos](https://github.com/santinoviviani/fluid-dynamics-simulations):** trayectorias con Runge–Kutta, una red neuronal informada por la física y métodos espectrales, validados contra soluciones exactas.
 - **[Efecto Leidenfrost](https://github.com/santinoviviani/leidenfrost-liquid-nitrogen)**, **[cuantización de la conductancia](https://github.com/santinoviviani/conductance-quantization)** y **[detector de metales](https://github.com/santinoviviani/eddy-current-metal-detector):** proyectos de laboratorio con montaje, medición y un modelo en Python.
-- **[Luces WiFi](https://github.com/santinoviviani/Luces-Wifi):** una app para manejar luces de distintas marcas desde un solo lugar.
+- **[Hi-lights](https://github.com/santinoviviani/Luces-Wifi):** una app para Windows y Android que maneja mis luces Tuya y Magic Home y el comedero de la mascota.
 
 Busco una primera experiencia en análisis de datos, investigación y desarrollo, instrumentación o energía, compatible con la cursada.
 
