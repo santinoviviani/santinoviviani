@@ -27,6 +27,8 @@ Days before the 2026 Las Vegas Grand Prix we predicted the starting grid, the pl
 |:---:|:---:|:---:|:---:|
 | 2.7 places per driver | ✓ predicted correctly | 4.2 places (using the real grid: 5.0) | 15 of 22 |
 
+Both errors are mean absolute errors: for each driver, the difference between predicted and actual position, averaged over the 22 drivers.
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat) ![APIs](https://img.shields.io/badge/REST%20APIs-555555?style=flat)
 
 <br>
@@ -77,7 +79,7 @@ A Colpitts oscillator that detects non-magnetic metals, explained with an eddy-c
 
 <br>
 
-## Side project: Hi-lights
+## Personal project: Hi-lights
 
 **[Luces-Wifi](https://github.com/santinoviviani/Luces-Wifi)** · a Windows and Android app that controls my smart lights (Tuya and Magic Home) and a pet feeder from one screen, with groups, moods, schedules and a demo mode. Lights are controlled over the local network, and Tuya's cloud is used away from home. Flask server and a web interface.
 
